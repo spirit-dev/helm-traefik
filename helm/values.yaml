@@ -1,0 +1,12 @@
+# Only the values this wrapper chart itself consumes plus intentional
+# overrides live here. All Traefik defaults come from the dependency chart
+# (traefik 41.x), which enforces a strict values schema — do NOT vendor a
+# copy of the upstream values.yaml here: it drifts on every Renovate bump
+# and then fails schema validation. Override keys in values.turingpi.yaml.
+traefikContext:
+  internal:
+    fullnameOverride: ""
+  externalPrivate:
+    fullnameOverride: ""
+  externalPublic:
+    fullnameOverride: ""
